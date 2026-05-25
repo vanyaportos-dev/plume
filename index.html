@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Plume Connect — VPN нового поколения</title>
+  <meta name="description" content="Plume Connect — VPN с 31 сервером в 15 странах. Протокол VLESS Reality. DPI не видит. Без логов.">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAVIGATION -->
+<nav class="navbar" id="navbar">
+  <div class="nav-container">
+    <a href="/" class="nav-logo">
+      <i class="fas fa-feather-alt"></i> Plume Connect
+    </a>
+    <div class="nav-links">
+      <a href="#features">Возможности</a>
+      <a href="#pricing">Тарифы</a>
+      <a href="#faq">FAQ</a>
+    </div>
+    <div class="nav-actions">
+      <a href="/login" class="btn-ghost">Войти</a>
+      <a href="/register" class="btn-accent">Начать</a>
+      <button class="mobile-toggle" id="mobileToggle" aria-label="Меню">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<!-- MOBILE MENU -->
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#features">Возможности</a>
+  <a href="#pricing">Тарифы</a>
+  <a href="#faq">FAQ</a>
+  <a href="/login">Войти</a>
+  <a href="/register" class="btn-accent">Начать</a>
+</div>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-bg">
+    <div class="hero-orb hero-orb-1"></div>
+    <div class="hero-orb hero-orb-2"></div>
+    <div class="hero-grid"></div>
+  </div>
+  <div class="hero-content">
+    <h1 class="hero-title">
+      Plume Connect —<br><span class="gradient">VPN нового поколения</span>
+    </h1>
+    <p class="hero-subtitle">
+      31 сервер в 15 странах. Протокол VLESS Reality. DPI не видит. Без логов.
+    </p>
+    <div class="hero-buttons">
+      <a href="/register" class="btn-accent btn-lg">
+        <i class="fas fa-rocket"></i> Выбрать тариф
+      </a>
+      <a href="#features" class="btn-outline btn-lg">
+        Как это работает <i class="fas fa-chevron-down"></i>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- FEATURES -->
+<section class="features" id="features">
+  <div class="container">
+    <h2 class="section-title">Всё, что нужно для<br><span class="gradient">безопасного интернета</span></h2>
+    <p class="section-subtitle">Современные технологии шифрования, высокая скорость и удобное управление.</p>
+    <div class="features-grid">
+      <div class="feature-card">
+        <div class="feature-icon"><i class="fas fa-shield-alt"></i></div>
+        <h3>Военное шифрование</h3>
+        <p>VLESS Reality маскирует трафик под обычный HTTPS. DPI не видит ваш VPN.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon"><i class="fas fa-bolt"></i></div>
+        <h3>Скорость без лимитов</h3>
+        <p>Канал до 10 Гбит/с на каждом сервере. Никаких искусственных ограничений.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon"><i class="fas fa-globe"></i></div>
+        <h3>31 сервер в мире</h3>
+        <p>Европа, Азия, Америка. Автоматический выбор лучшего узла для вашей задачи.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon"><i class="fas fa-user-secret"></i></div>
+        <h3>Политика No-Log</h3>
+        <p>Мы не храним данные о ваших подключениях, IP-адресах и активности.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon"><i class="fas fa-robot"></i></div>
+        <h3>Telegram-бот</h3>
+        <p>Управляйте подпиской, получайте конфиги и следите за серверами в Telegram.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon"><i class="fas fa-infinity"></i></div>
+        <h3>Безлимитный трафик</h3>
+        <p>На тарифе Ultra — никаких ограничений. На других — щедрые лимиты.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PRICING -->
+<section class="pricing" id="pricing">
+  <div class="container">
+    <h2 class="section-title">Прозрачные цены,<br><span class="gradient">без скрытых платежей</span></h2>
+    <p class="section-subtitle">Выберите подходящий план. Отмена в любой момент без штрафов.</p>
+    <div class="pricing-grid">
+      <!-- Standard -->
+      <div class="pricing-card">
+        <h3>Standard</h3>
+        <div class="price"><span>199</span> ₽/мес</div>
+        <ul>
+          <li><i class="fas fa-check"></i> 1 устройство</li>
+          <li><i class="fas fa-check"></i> 30 ГБ трафика</li>
+          <li><i class="fas fa-check"></i> 31 сервер</li>
+          <li><i class="fas fa-check"></i> VLESS Reality</li>
+          <li><i class="fas fa-check"></i> Telegram-бот</li>
+        </ul>
+        <a href="/register" class="btn-accent btn-full">Выбрать Standard</a>
+      </div>
+      <!-- Pro -->
+      <div class="pricing-card popular">
+        <span class="badge">Популярный</span>
+        <h3>Pro</h3>
+        <div class="price"><span>399</span> ₽/мес</div>
+        <ul>
+          <li><i class="fas fa-check"></i> 3 устройства</li>
+          <li><i class="fas fa-check"></i> 100 ГБ трафика</li>
+          <li><i class="fas fa-check"></i> 31 сервер</li>
+          <li><i class="fas fa-check"></i> VLESS Reality</li>
+          <li><i class="fas fa-check"></i> Приоритетная поддержка</li>
+        </ul>
+        <a href="/register" class="btn-accent btn-full">Выбрать Pro</a>
+      </div>
+      <!-- Ultra -->
+      <div class="pricing-card">
+        <h3>Ultra</h3>
+        <div class="price"><span>799</span> ₽/мес</div>
+        <ul>
+          <li><i class="fas fa-check"></i> 5 устройств</li>
+          <li><i class="fas fa-check"></i> Безлимитный трафик</li>
+          <li><i class="fas fa-check"></i> 31 сервер</li>
+          <li><i class="fas fa-check"></i> VLESS Reality</li>
+          <li><i class="fas fa-check"></i> VIP-поддержка</li>
+        </ul>
+        <a href="/register" class="btn-accent btn-full">Выбрать Ultra</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="faq" id="faq">
+  <div class="container">
+    <h2 class="section-title">Часто задаваемые<br><span class="gradient">вопросы</span></h2>
+    <div class="faq-list">
+      <div class="faq-item">
+        <button class="faq-question">Как подключиться к VPN? <i class="fas fa-chevron-down"></i></button>
+        <div class="faq-answer"><p>После оплаты вы получаете конфигурационный файл. Установите приложение v2rayNG (Android), Streisand (iOS) или Hiddify (Windows/macOS), импортируйте конфиг — и готово. Подробная инструкция доступна в личном кабинете.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question">Почему VLESS Reality? <i class="fas fa-chevron-down"></i></button>
+        <div class="faq-answer"><p>VLESS Reality маскирует VPN-трафик под обычный HTTPS. Даже глубокая инспекция пакетов (DPI) не видит разницы. WireGuard давно блокируется в РФ, поэтому мы используем только VLESS.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question">Хранятся ли мои логи? <i class="fas fa-chevron-down"></i></button>
+        <div class="faq-answer"><p>Нет. Мы придерживаемся строгой политики No-Log. Мы не записываем и не храним данные о ваших подключениях, посещённых сайтах, IP-адресах или времени активности.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question">Сколько устройств можно подключить? <i class="fas fa-chevron-down"></i></button>
+        <div class="faq-answer"><p>Standard — 1 устройство, Pro — 3 устройства, Ultra — 5 устройств. Для каждого создаётся отдельный конфиг. Можно удалить старое устройство и добавить новое в личном кабинете.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question">Как работает возврат? <i class="fas fa-chevron-down"></i></button>
+        <div class="faq-answer"><p>Гарантия возврата в течение 7 дней с момента оплаты, если VPN не работает на вашем устройстве или в вашем регионе. Напишите в поддержку — средства вернутся в течение 3 рабочих дней.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <a href="/" class="nav-logo"><i class="fas fa-feather-alt"></i> Plume Connect</a>
+        <p style="color:var(--text-secondary);margin-top:8px;font-size:0.85rem;">VPN нового поколения</p>
+      </div>
+      <div>
+        <h4>Навигация</h4>
+        <a href="#features">Возможности</a>
+        <a href="#pricing">Тарифы</a>
+        <a href="#faq">FAQ</a>
+      </div>
+      <div>
+        <h4>Поддержка</h4>
+        <a href="https://t.me/plumecrobot">Telegram-бот</a>
+        <a href="/login">Личный кабинет</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Plume Connect. Все права защищены.</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+// Mobile menu
+document.getElementById('mobileToggle').addEventListener('click', () => {
+  document.getElementById('mobileMenu').classList.toggle('open');
+});
+
+// Sticky navbar
+window.addEventListener('scroll', () => {
+  document.getElementById('navbar').classList.toggle('scrolled', window.scrollY > 50);
+});
+
+// FAQ accordion
+document.querySelectorAll('.faq-question').forEach(btn => {
+  btn.addEventListener('click', () => {
+    const item = btn.parentElement;
+    const isOpen = item.classList.contains('active');
+    document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('active'));
+    if (!isOpen) item.classList.add('active');
+  });
+});
+
+// Smooth scroll for anchor links
+document.querySelectorAll('a[href^="#"]').forEach(link => {
+  link.addEventListener('click', (e) => {
+    e.preventDefault();
+    const target = document.querySelector(link.getAttribute('href'));
+    if (target) target.scrollIntoView({ behavior: 'smooth' });
+  });
+});
+</script>
+</body>
+                </html>
